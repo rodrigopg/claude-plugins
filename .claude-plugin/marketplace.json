@@ -225,6 +225,21 @@
         "focus",
         "status"
       ]
+    },
+    {
+      "name": "competitor-watch",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rodrigopg/competitor-watch.git"
+      },
+      "description": "Competitor monitor engine: watches sites and GitHub repos, keeps a living roadmap per product (private repo)",
+      "category": "productivity",
+      "tags": [
+        "competitors",
+        "monitoring",
+        "roadmap",
+        "cron"
+      ]
     }
   ]
 }
