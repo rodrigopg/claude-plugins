@@ -240,6 +240,22 @@
         "roadmap",
         "cron"
       ]
+    },
+    {
+      "name": "onfly",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rodrigopg/claude-skill-onfly.git"
+      },
+      "description": "Launch Onfly expenses and monthly RDVs (KM, tolls, lunches) via REST API with receipts (private repo)",
+      "category": "productivity",
+      "tags": [
+        "onfly",
+        "expenses",
+        "reimbursement",
+        "rdv",
+        "automation"
+      ]
     }
   ]
 }
