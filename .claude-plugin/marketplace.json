@@ -245,9 +245,9 @@
       "name": "onfly",
       "source": {
         "source": "url",
-        "url": "https://github.com/rodrigopg/claude-skill-onfly.git"
+        "url": "https://github.com/rodrigopg/claude-onfly.git"
       },
-      "description": "Launch Onfly expenses and monthly RDVs (KM, tolls, lunches) via REST API with receipts (private repo)",
+      "description": "Launch Onfly expenses and monthly reports (KM, tolls, meals) via the REST API with receipts; /onfly:setup builds your own profile",
       "category": "productivity",
       "tags": [
         "onfly",
